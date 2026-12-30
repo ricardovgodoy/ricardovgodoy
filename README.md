@@ -10,7 +10,7 @@ I work on robot learning and shared autonomy for manipulation and locomanipulati
 
 [HiveBoard](https://hiveboard-bench.github.io/) is a 3D-printable benchmark for comparing how robot grippers, dexterous hands, and prostheses operate the same physical mechanisms.
 
-<a href="https://hiveboard-bench.github.io/"><img src="media/hiveboard-print-to-use.webp" width="420" alt="3D printing HiveBoard parts, the assembled board, and a Macao prosthetic hand turning a ball valve"></a>
+<a href="https://hiveboard-bench.github.io/"><img src="media/hiveboard-print-to-use.webp" width="420" alt="3D printing HiveBoard parts, the assembled board, and a Franka Research 3 turning a ball valve"></a>
 
 - [HiveBoard](https://github.com/hiveboard-bench/HiveBoard) — CAD models, printable parts, and evaluation protocols.
 - [isaaclab-hiveboard](https://github.com/hiveboard-bench/isaaclab-hiveboard) — simulation environments and scripted demonstrations for ANYmal and Franka.
